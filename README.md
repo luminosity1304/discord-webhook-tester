@@ -1,3 +1,3 @@
 uh u can install requests if u want but it works without requests
 
-test your discord webhook with python!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+test your discord webhook with python twin
